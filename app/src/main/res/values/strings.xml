@@ -1,3 +1,51 @@
 <resources>
     <string name="app_name">Lab4Mobile</string>
+
+    <string name="category_onsen">Hot Springs</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_temples">Temples</string>
+    <string name="category_parks">Parks</string>
+
+    <string name="place1_name">Beppu Onsen</string>
+    <string name="place1_description">The largest hot spring with seven terraces. Mineral water beneficial for skin.</string>
+
+    <string name="place2_name">Takegawa Sand Bath</string>
+    <string name="place2_description">Unique sand bath on the ocean shore. You are buried in hot sand.</string>
+
+    <string name="place3_name">Hell Onsen</string>
+    <string name="place3_description">Blue hot spring with water temperature of 98 degrees. Name translates as Hell.</string>
+
+    <string name="place4_name">Toyken Restaurant</string>
+    <string name="place4_description">Legendary restaurant with steamed chicken dishes. Operating since 1979.</string>
+
+    <string name="place5_name">Chicken Tavern</string>
+    <string name="place5_description">Small place with best chicken tempura in town. Lines every day.</string>
+
+    <string name="place6_name">Ramen Hoteru</string>
+    <string name="place6_description">Traditional pork bone ramen with local water.</string>
+
+    <string name="place7_name">Kamogawa Temple</string>
+    <string name="place7_description">Ancient Shinto temple from 14th century in bamboo grove.</string>
+
+    <string name="place8_name">Kojo-ji Temple</string>
+    <string name="place8_description">Buddhist temple with city view and rock garden.</string>
+
+    <string name="place9_name">Takio-ji Temple</string>
+    <string name="place9_description">Temple at waterfall base. Meditation place.</string>
+
+    <string name="place10_name">Umi Jigoku Park</string>
+    <string name="place10_description">Park around hot springs with tropical plants.</string>
+
+    <string name="place11_name">Bamboo Park</string>
+    <string name="place11_description">Quiet park with paths among bamboo and ponds.</string>
+
+    <string name="place12_name">Beppu Gardens</string>
+    <string name="place12_description">Japanese garden with pagodas, bridges and seasonal flowers.</string>
+    <string name="categories">Categories</string>
+    <string name="about_app">About app</string>
+    <string name="settings">Settings</string>
+    <string name="menu">Menu</string>
+    <string name="places">Places</string>
+    <string name="about_place">About place</string>
+    <string name="about_app_info">A guide app for Beppu, Japan. Hot springs, restaurants, temples, and parks.</string>
 </resources>

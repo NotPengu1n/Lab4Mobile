@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лабораторная работа №4</string>
+    <string name="category_onsen">Горячие источники</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_temples">Храмы</string>
+    <string name="category_parks">Парки</string>
+
+    <string name="place1_name">Беппу Онсэн</string>
+    <string name="place1_description">Крупнейший горячий источник с семью террасами. Вода содержит минералы, полезные для кожи.</string>
+
+    <string name="place2_name">Песчаная ванна Такегава</string>
+    <string name="place2_description">Уникальная песчаная ванна на берегу океана. Вас закапывают в горячий песок.</string>
+
+    <string name="place3_name">Хелли Онсэн</string>
+    <string name="place3_description">Голубой горячий источник с температурой воды 98 градусов. Название переводится как Ад.</string>
+
+    <string name="place4_name">Ресторан Тойкен</string>
+    <string name="place4_description">Легендарный ресторан с блюдами из курицы на пару. Работает с 1979 года.</string>
+
+    <string name="place5_name">Куриная забегаловка</string>
+    <string name="place5_description">Маленькое место с лучшей курицей темпура в городе. Очереди каждый день.</string>
+
+    <string name="place6_name">Рамэн Хотэру</string>
+    <string name="place6_description">Традиционный рамэн на свином бульоне с добавлением местной воды.</string>
+
+    <string name="place7_name">Храм Камогава</string>
+    <string name="place7_description">Древний синтоистский храм XIV века среди бамбуковой рощи.</string>
+
+    <string name="place8_name">Храм Кодзо-дзи</string>
+    <string name="place8_description">Буддийский храм с видом на город и садом камней.</string>
+
+    <string name="place9_name">Храм Такио-дзи</string>
+    <string name="place9_description">Храм у подножия водопада. Место для медитаций.</string>
+
+    <string name="place10_name">Парк Уми Жигуоку</string>
+    <string name="place10_description">Парк вокруг горячих источников с тропическими растениями.</string>
+
+    <string name="place11_name">Бамбуковый парк</string>
+    <string name="place11_description">Тихий парк с дорожками среди бамбука и прудами.</string>
+
+    <string name="place12_name">Сады Беппу</string>
+    <string name="place12_description">Японский сад с пагодами, мостиками и сезонными цветами.</string>
+    <string name="categories">Категории</string>
+    <string name="about_app">О приложении</string>
+    <string name="settings">Настройки</string>
+    <string name="menu">Меню</string>
+    <string name="places">Список мест</string>
+    <string name="about_place">Детали места</string>
+    <string name="about_app_info">Приложение-гид по городу Беппу, Япония. Горячие источники, рестораны, храмы и парки.</string>
+</resources>
